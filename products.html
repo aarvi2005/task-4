@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Products</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script-products.js" defer></script>
+</head>
+<body class="products-bg">
+<header>
+    <h1>Products</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="todo.html">To‑Do List</a>
+    </nav>
+</header>
+
+<section>
+    <label>Category:</label>
+    <select id="categoryFilter" onchange="applyFilters()">
+        <option value="all">All</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+    </select>
+
+    <label>Sort by Price:</label>
+    <select id="priceSort" onchange="applyFilters()">
+        <option value="low-high">Low to High</option>
+        <option value="high-low">High to Low</option>
+    </select>
+</section>
+
+<div id="productList" class="product-container"></div>
+</body>
+</html>
